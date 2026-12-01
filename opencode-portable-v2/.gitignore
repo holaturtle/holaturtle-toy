@@ -1,0 +1,11 @@
+/Engine/
+/Profile/
+/Workspace/
+/Runtime/
+/Backup/
+.env
+.env.*
+auth.json
+opencode.db*
+*.key
+*.pem
